@@ -1,0 +1,50 @@
+/* SPDX-License-Identifier: MIT */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: var(--font); line-height: 1.6; color: var(--ink); background: var(--paper); }
+.wrap { width: min(100% - 32px, var(--content)); margin-inline: auto; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+[hidden] { display: none !important; }
+a { color: var(--navy); }
+.skip { position: absolute; left: 8px; top: -80px; background: var(--white); padding: 8px 12px; z-index: 20; }
+.skip:focus { top: 8px; }
+header.topo { background: var(--navy-deep); }
+header.topo .wrap { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; padding-block: 12px; }
+header.topo a { color: var(--white); text-decoration: none; font-size: .92rem; padding: 6px 0; }
+header.topo .marca { font-weight: 800; font-size: 1.1rem; margin-right: auto; }
+header.topo a[aria-current="page"] { border-bottom: 2px solid var(--accent); }
+.hero { background: var(--navy); color: var(--white); padding-block: 48px; }
+.hero h1 { margin: 0 0 8px; font-size: clamp(1.9rem, 6vw, 3.2rem); line-height: 1.1; }
+.hero p { max-width: 62ch; margin: 8px 0; }
+.hero .sobre { color: #cfdae5; }
+section { padding-block: 32px; }
+h2 { color: var(--navy); line-height: 1.2; margin: 0 0 12px; font-size: 1.55rem; }
+h3 { margin: 0 0 6px; font-size: 1.08rem; }
+.grid { display: grid; gap: var(--gap); grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+.card { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
+.card p { margin: 6px 0; }
+.muted { color: var(--muted); font-size: .92rem; }
+.tag { display: inline-block; font-size: .76rem; font-weight: 700; padding: 2px 10px; border-radius: 99px; background: #e8eef5; color: var(--navy); }
+.tag.ok { background: var(--ok-bg); color: var(--ok); } .tag.warn { background: var(--warn-bg); color: var(--warn); } .tag.bad { background: var(--bad-bg); color: var(--bad); }
+.btn { display: inline-block; min-height: 44px; padding: 10px 18px; border-radius: 99px; border: 1px solid var(--navy); background: var(--white); color: var(--navy); font: inherit; font-weight: 700; cursor: pointer; text-decoration: none; }
+.btn.pri { background: var(--accent); border-color: var(--accent); color: var(--navy-deep); }
+.btn[aria-pressed="true"] { background: var(--navy); color: var(--white); }
+.row { display: flex; flex-wrap: wrap; gap: 10px; margin-block: 10px; }
+.opcoes { display: grid; gap: 8px; margin-block: 12px; }
+.opcoes .btn { border-radius: var(--radius); text-align: left; font-weight: 500; }
+.aviso { border-left: 4px solid var(--accent); background: var(--white); padding: 12px 16px; border-radius: 0 var(--radius) var(--radius) 0; }
+label { display: grid; gap: 4px; font-weight: 600; font-size: .9rem; }
+input, select, textarea { font: inherit; padding: 9px 10px; border: 1px solid #7b8794; border-radius: 8px; background: var(--white); width: 100%; }
+details { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 16px; margin-block: 8px; }
+summary { cursor: pointer; font-weight: 700; }
+.recibo { font-family: ui-monospace, Consolas, monospace; overflow-wrap: anywhere; background: #eef2f6; padding: 12px; border-radius: 8px; }
+table { width: 100%; border-collapse: collapse; font-size: .92rem; background: var(--white); }
+th, td { border: 1px solid var(--line); padding: 8px; text-align: left; vertical-align: top; }
+.tabela { overflow-x: auto; }
+.termo { border: 0; background: none; padding: 0; font: inherit; color: inherit; text-decoration: underline dotted; cursor: help; }
+.pop { position: fixed; left: 16px; right: 16px; bottom: 16px; max-width: 520px; margin-inline: auto; background: var(--navy-deep); color: var(--white); border-radius: var(--radius); padding: 14px 18px; z-index: 30; }
+.barra { height: 10px; background: #e3e8ee; border-radius: 99px; overflow: hidden; }
+.barra > span { display: block; height: 100%; background: var(--navy); }
+footer { background: var(--navy-deep); color: #cfdae5; padding-block: 24px; margin-top: 32px; font-size: .9rem; }
+footer a { color: var(--white); }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { animation: none !important; transition: none !important; } }
